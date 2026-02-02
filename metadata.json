@@ -1,0 +1,8 @@
+{
+  "name": "Xivam AI",
+  "description": "A high-performance agentic workspace for building multi-file applications with live preview, device emulators, and self-healing loops.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
